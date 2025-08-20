@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RS Electrician Services</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {margin:0;font-family:Arial,sans-serif;background:#fdfdfd;color:#333;}
+    header {
+      position:sticky;top:0;
+      background: yellow;
+      color:#000;display:flex;align-items:center;justify-content:space-between;
+      padding:10px 20px;z-index:1000;flex-wrap: wrap;
+    }
+    header img.logo {height:60px;}
+    .cta {display:flex;flex-wrap:wrap;gap:10px;}
+    .cta a {padding:8px 14px;border-radius:6px;text-decoration:none;font-weight:bold;}
+    .call-btn {background:#27ae60;color:#fff;}
+    .wa-btn {background:#25d366;color:#fff;}
+
+    /* Navigation */
+    nav {position:relative;}
+    .menu-icon {
+      font-size:30px;cursor:pointer;display:block;
+    }
+    ul.nav-links {
+      list-style:none;padding:0;margin:0;
+      position:absolute;right:0;top:60px;
+      background:#fff;border:1px solid #ccc;
+      display:none;flex-direction:column;
+      width:200px;
+    }
+    ul.nav-links li {border-bottom:1px solid #ddd;}
+    ul.nav-links li a {
+      display:block;padding:10px;color:#000;text-decoration:none;
+    }
+    ul.nav-links li a:hover {background:#f2f2f2;}
+    .show {display:flex !important;}
+
+    section {padding:40px 20px;}
+    section h2 {text-align:center;margin-bottom:20px;}
+    .service {
+      border:1px solid #ccc;margin:15px 0;padding:15px;
+      border-radius:8px;background:#fff;max-width:600px;margin-left:auto;margin-right:auto;
+    }
+    .service img {width:100%;max-height:250px;object-fit:cover;border-radius:8px;}
+    .service h3 {margin:10px 0;color:#2980b9;}
+    .service .price {font-weight:bold;color:#c0392b;text-align:center;margin-bottom:10px;}
+    form {margin-top:10px;display:flex;flex-direction:column;gap:8px;}
+    input,textarea,button {padding:8px;border:1px solid #ccc;border-radius:5px;}
+    button {background:#e74c3c;color:#fff;font-weight:bold;cursor:pointer;animation:blink 1s infinite;}
+    @keyframes blink {50%{opacity:0.5;}}
+    footer {background:#111;color:#fff;text-align:center;padding:20px;margin-top:30px;}
+    #stars span {font-size:30px;cursor:pointer;color:#ccc;}
+    #stars span.active {color:gold;}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="https://i.ibb.co/zVtTNrxm/file-00000000868861f6988cbd611b3b56d4-Photoroom.png" class="logo" alt="RS Electrician Logo">
+
+    <!-- Menu -->
+    <nav>
+      <span class="menu-icon" onclick="toggleMenu()">☰</span>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#home-services">Home Services</a></li>
+        <li><a href="#commercial">Commercial Services</a></li>
+        <li><a href="#industrial">Industrial Services</a></li>
+        <li><a href="#other">Other Services</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="cta">
+      <a class="call-btn" href="tel:+916389293604">📞 Call</a>
+      <a class="wa-btn" href="https://wa.me/916389293604" target="_blank">💬 WhatsApp</a>
+    </div>
+  </header>
+
+  <script>
+    function toggleMenu(){
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+  </script>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>🏠 Welcome to RS Electrician</h2>
+    <p style="max-width:800px;margin:auto;font-size:18px;line-height:1.6;text-align:center;">
+      We provide <b>professional and affordable electrical services</b> for homes, shops, offices, factories, and more.  
+      From simple fan & light installations to heavy industrial wiring, our trained technicians ensure safety, reliability, and quick service at your doorstep.  
+      <br><br>
+      हम आपके घर, दुकान, ऑफिस और फैक्ट्री के लिए <b>सुरक्षित और किफायती बिजली सेवाएँ</b> प्रदान करते हैं।  
+      चाहे काम छोटा हो या बड़ा – जैसे फैन, लाइट लगाना, स्विच बोर्ड रिपेयर, मीटर या वायरिंग – हमारी टीम आपको समय पर और भरोसेमंद सेवा उपलब्ध कराएगी।  
+    </p>
+  </section>
+
+  <!-- 🏠 Home Services -->
+  <section id="home-services">
+    <h2>🏠 Home Services (घरेलू सेवाएँ)</h2>
+
+    <div class="service"><h3>Ceiling Fan Installation – ₹300</h3><img src="https://i.ibb.co/r2WhpWC5/f34d5de105f7a414f44320327480dab4.jpg"><div class="price">Metro ₹300 | Tier-2 ₹300 | Town ₹300</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Ceiling Fan Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Tube Light / Bulb Fitting – ₹200</h3><img src="https://i.ibb.co/bRC1DM9P/45d49449d6619c3a5a00ef07a3b3745d.jpg"><div class="price">Metro ₹200 | Tier-2 ₹200 | Town ₹200</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Tube Light / Bulb Fitting"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Switch Board Repair – ₹250</h3><img src="https://i.ibb.co/mF2m5TLs/1ee66e61ec9c2948e8169444801fe4af.jpg"><div class="price">Metro ₹250 | Tier-2 ₹250 | Town ₹250</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Switch Board Repair"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Geyser Installation – ₹600</h3><img src="https://i.ibb.co/pCGqdWh/8063f8af8395945dc6331a8bc6171f95.jpg"><div class="price">Metro ₹600 | Tier-2 ₹600 | Town ₹600</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Geyser Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Inverter + Battery Connection – ₹500</h3><img src="https://i.ibb.co/nqgnzqR3/c9508d265077d28f2b178a64dab0a1b4.jpg"><div class="price">Metro ₹500 | Tier-2 ₹500 | Town ₹500</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Inverter + Battery Connection"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>House casing caping wiring per room – ₹1500</h3><img src="https://i.ibb.co/j09CFqk/d26077ec813e7f9d9a086a5958e52e0e.jpg"><div class="price">Metro ₹1500 | Tier-2 ₹1500 | Town ₹1500</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="House casing caping wiring"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>House hidden wiring per room – ₹2000</h3><img src="https://i.ibb.co/hJsWvPh9/ef07b5effc723c2841479ebc2037d69b.jpg"><div class="price">Metro ₹2000 | Tier-2 ₹2000 | Town ₹2000</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="House hidden wiring"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+  </section>
+
+  <!-- 🏢 Commercial Services -->
+  <section id="commercial">
+    <h2>🏢 Commercial Services (वाणिज्यिक सेवाएँ)</h2>
+
+    <div class="service"><h3>Office/Shop Wiring per ft. – ₹18, ₹15, ₹12</h3><img src="https://i.ibb.co/fGTBDnmH/ad67c452606f520d69446eaf5fbf6b14.jpg"><div class="price">Metro ₹18 | Tier-2 ₹15 | Town ₹12</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Office/Shop Wiring"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Meter Installation – ₹700, ₹500, ₹400</h3><img src="https://i.ibb.co/5x5BjH8q/e714bdaf4f89d108a6af4627e8a61110.jpg"><div class="price">Metro ₹700 | Tier-2 ₹500 | Town ₹400</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Meter Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Distribution Board (DB) Installation – ₹1000, ₹800, ₹600</h3><img src="https://i.ibb.co/S47Pj2hR/0e464c5c180492a57070784a0b9423b1.jpg"><div class="price">Metro ₹1000 | Tier-2 ₹800 | Town ₹600</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="DB Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>CCTV Installation per Camera – ₹500, ₹350, ₹300</h3><img src="https://i.ibb.co/RkLKJQxP/0d4d815b737e9f8ae9f3df0a31ae9143.jpg"><div class="price">Metro ₹500 | Tier-2 ₹350 | Town ₹300</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="CCTV Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>AC connection point/board – ₹600, ₹450, ₹350</h3><img src="https://i.ibb.co/5X9zSP4q/ae5c8b2c719292a21494026f94c913e6.jpg"><div class="price">Metro ₹600 | Tier-2 ₹450 | Town ₹350</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="AC Connection"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+  </section>
+
+  <!-- 🏭 Industrial Services -->
+  <section id="industrial">
+    <h2>🏭 Industrial Services (औद्योगिक सेवाएँ)</h2>
+
+    <div class="service"><h3>Factory Wiring per ft. – ₹20, ₹18, ₹15</h3><img src="https://i.ibb.co/zWGkR1wQ/d25c0ed5949dc1435aed0d94fb09ba34.jpg"><div class="price">Metro ₹20 | Tier-2 ₹18 | Town ₹15</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Factory Wiring"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Motor Installation – ₹1000, ₹750, ₹600</h3><img src="https://i.ibb.co/bRNTNkkc/3d44539f77a0196882fba1af1c03b581.jpg"><div class="price">Metro ₹1000 | Tier-2 ₹750 | Town ₹600</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Motor Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Machine Panel Installation – ₹2000, ₹1500, ₹1200</h3><img src="https://i.ibb.co/KpScXzkz/4ffd8a030b3bef621dc090bdb1351434.jpg"><div class="price">Metro ₹2000 | Tier-2 ₹1500 | Town ₹1200</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Machine Panel Installation"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Generator Connection – ₹2000, ₹1500, ₹1200</h3><img src="https://i.ibb.co/Jw5jW6nn/7a5d7c4bd8fe2d86c38d847eb1b30997.jpg"><div class="price">Metro ₹2000 | Tier-2 ₹1500 | Town ₹1200</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Generator Connection"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+  </section>
+
+  <!-- ⚡ Other Services -->
+  <section id="other">
+    <h2>⚡ Other Services (अन्य सेवाएँ)</h2>
+
+    <div class="service"><h3>Short Circuit Repair – ₹500, ₹300, ₹200</h3><img src="https://i.ibb.co/p6bN8pfK/16d4572fd96c66f033b6e1fe6b596744.jpg"><div class="price">Metro ₹500 | Tier-2 ₹300 | Town ₹200</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Short Circuit Repair"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Appliances Repairing</h3><img src="https://i.ibb.co/WpDTZ6Lp/96aeaad40c58aaa7b0a652580a843fed.jpg"><div class="price">Metro ₹— | Tier-2 ₹— | Town ₹—</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Appliances Repairing"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Appliance & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Earthing – ₹2000, ₹1500, ₹1000</h3><img src="https://i.ibb.co/G4V7Ztc3/df0aaeb61b442c8a657fae6c0c98f823.jpg"><div class="price">Metro ₹2000 | Tier-2 ₹1500 | Town ₹1000</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Earthing"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form></div>
+
+    <div class="service"><h3>Emergency Visit (Minimum Charge) – ₹800, ₹650, ₹400</h3><img src="https://i.ibb.co/FkyjKXq2/87ef1f60d07dc2e427dfbc3c25f1d481.jpg"><div class="price">Metro ₹800 | Tier-2 ₹650 | Town ₹400</div><form action="https://formsubmit.co/rselectrician9283@gmail.com" method="POST"><input type="hidden" name="service" value="Emergency Visit"><input type="text" name="name" placeholder="Your Name" required><input type="tel" name="phone" placeholder="Phone Number" required><textarea name="message" placeholder="Address & Details"></textarea><button type="submit">✨ Book Now</button></form><p style="text-align:center;color:#c0392b;">* Agar location 25 km se door hai to visiting charge alag se lagega</p></div>
+  </section>
+
+  <!-- ⭐ Feedback Section -->
+  <section id="feedback">
+    <h2>⭐ Customer Feedback</h2>
+    <p style="text-align:center;">Please rate our service</p>
+    <div id="stars" style="text-align:center;">
+      <span onclick="rate(1)">★</span>
+      <span onclick="rate(2)">★</span>
+      <span onclick="rate(3)">★</span>
+      <span onclick="rate(4)">★</span>
+      <span onclick="rate(5)">★</span>
+    </div>
+  </section>
+
+  <script>
+    function rate(n) {
+      let stars = document.querySelectorAll('#stars span');
+      stars.forEach((star, i) => {
+        if (i < n) star.classList.add('active');
+        else star.classList.remove('active');
+      });
+      alert("Thanks for giving " + n + " star rating!");
+    }
+  </script>
+
+  <!-- 🌐 Footer -->
+  <footer id="contact">
+    <p>© 2025 RS Electrician Services | All Rights Reserved</p>
+    <p>📞 Contact: +91 6389293604 | 💬 WhatsApp: 6389293604</p>
+  </footer>
+</body>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            </html>
